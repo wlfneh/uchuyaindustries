@@ -1,0 +1,6 @@
+Abre index.html (o usa Live Server en VS Code).
+css/style.css: colores y fuentes. js/main.js: numero, mensajes y fechas festivas.
+AVISO: Thopcer es una version demo (sin tildes ni ñ: evitalas en titulos grandes); compra su licencia antes de publicar la web con fines comerciales y revisa la licencia de Batica Sans.
+
+Ilustraciones en img/ (puedes reemplazarlas por tus fotos manteniendo el nombre, o cambiar la ruta en js/main.js).
+Para probar una ventana festiva: index.html?fiesta=navidad (nombres: archivos de img/festivos).
